@@ -1,0 +1,35 @@
+<!-- Built by @frenkiofficial — https://github.com/frenkiofficial -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loyalty Points Tracker</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Loyalty Points Tracker</h1>
+    <p>Bean &amp; Leaf Coffee · points, tiers and rewards for regulars — $1 spent earns 10 points.</p>
+  </div>
+  <div class="actions">
+    <button class="primary" id="sampleBtn">Add sample purchase ($12.50)</button>
+    <button class="ghost" id="resetBtn">Reset demo</button>
+  </div>
+</header>
+<section class="stats"><div class="card"><span>Members</span><strong id="statMembers">–</strong></div><div class="card"><span>Total points</span><strong id="statPoints">–</strong></div><div class="card"><span>Gold members</span><strong id="statGold">–</strong></div><div class="card"><span>Rewards redeemed</span><strong id="statRedeemed">–</strong></div></section>
+<section class="toolbar">
+  <div id="filters"></div>
+  <input id="search" type="search" placeholder="Search member…" aria-label="Search">
+</section>
+<p id="countLine" class="count"></p>
+<main>
+  <section id="list" aria-label="Members"></section>
+  <aside id="detail" aria-label="Member details"></aside>
+</main>
+<footer>Built by <a href="https://github.com/frenkiofficial">@frenkiofficial</a></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
